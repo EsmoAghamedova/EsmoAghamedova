@@ -93,11 +93,6 @@ A role-based reforestation platform connecting sponsors, volunteers, and busines
 
 **Flask · SQLAlchemy · Flask-Login · SQLite · role-based access · moderation workflows**
 
-### 📦 [Trackify](https://github.com/EsmoAghamedova/Trackify)
-A parcel tracking and delivery management application with separate client, company, and admin roles, shipment timelines, and shipment-based chat. Developed as a TBC IT Academy × GeoLab final project.
-
-**Flask · SQLAlchemy · Flask-Migrate · SQLite/PostgreSQL**
-
 ### 💼 [JobBoard](https://github.com/EsmoAghamedova/Job-Board) · [Live app](https://job-board-1fwu.onrender.com/)
 A full-stack job listings app with authentication, owner-only listing management, applications, protected CV downloads, and external API integration. Built as a Python course final project.
 
