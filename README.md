@@ -61,24 +61,37 @@ I am currently locked into a strict technical grind—focusing on database relat
 
 ---
 
-## 📌 Featured Backend Projects
+## 🚀 Featured Projects
 
-### 🌿 CalmSpace (Flask Web Application)
-*A mental wellness and personal productivity platform built to handle structured user routines.*
+### 🌿 [Green Guard](https://github.com/EsmoAghamedova/green-guard-main) · [Live demo](https://green-guard-vqfo.onrender.com/)
+A role-based platform for reforestation and anti-deforestation efforts, bringing volunteers, sponsors, and environmental reports into one place.
 
-- **Backend Architecture:** Built with Flask, managing data pipelines and routing logic.
-- **Database Design:** Implemented relational schemas using SQLAlchemy ORM (SQLite / PostgreSQL integration).
-- **Core Features:** Robust User Authentication, customized activity logging, and structured relational tables.
-- **Project Goal:** Mastering application patterns, database modeling, and structured backend architecture.
+- Built with Flask, SQLAlchemy, Flask-Login, and SQLite.
+- Includes volunteer campaigns, sponsorship records, geo-tagged reports, and admin verification/moderation.
 
-*(More pure REST APIs and database-driven projects coming as I progress! ⏳)*
+### 🌱 [CalmSpace](https://github.com/EsmoAghamedova/flask-jinja) · [Live demo](https://calmspace-xavf.onrender.com/)
+A Flask wellness and productivity tracker for moods, habits, and to-dos.
+
+- Uses SQLAlchemy for relational data and includes badges, an admin dashboard, and password-protected accounts.
+- Includes email verification and token-based password reset flows.
+
+### 📚 [StudyHub](https://github.com/EsmoAghamedova/studyhub)
+A team-built React and Flask study productivity app. I led the backend work on the API, database, and authentication.
+
+- Features notes, a Pomodoro timer, study-session tracking, and a stats dashboard.
+- Frontend: React; backend: Flask, Flask-SQLAlchemy, and Flask-JWT-Extended.
 
 ---
 
-## 📈 GitHub Activity
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EsmoAghamedova&theme=tokyo-night" />
+  <img src="https://github-readme-stats.vercel.app/api?username=EsmoAghamedova&show_icons=true&theme=tokyonight&hide_border=true" alt="Esmira's GitHub statistics" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsmoAghamedova&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used programming languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EsmoAghamedova&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
 </p>
 
 ---
