@@ -86,40 +86,37 @@ I'm also preparing to challenge myself through advanced AI learning and competit
 
 ## 🚀 Featured Projects
 
-A collection of projects I've built, contributed to, or explored while developing my programming skills.
+A selection of substantial applications I've built or contributed to, with a focus on practical workflows, backend systems, and real users.
 
-### 🌱 Green Guard
+### 🌱 [Green Guard](https://github.com/EsmoAghamedova/green-guard-main) · [Live app](https://green-guard-vqfo.onrender.com/)
+A role-based reforestation platform connecting sponsors, volunteers, and businesses with campaigns and environmental reporting. Built for a Technovation Girls competition submission.
 
-An environmental technology project developed as part of Technovation Girls.
+**Flask · SQLAlchemy · Flask-Login · SQLite · role-based access · moderation workflows**
 
-- Python and Flask
-- SQLite
-- HTML, CSS, JavaScript
-- Focused on environmental awareness and technology
+### 📦 [Trackify](https://github.com/EsmoAghamedova/Trackify)
+A parcel tracking and delivery management application with separate client, company, and admin roles, shipment timelines, and shipment-based chat. Developed as a TBC IT Academy × GeoLab final project.
 
-### 📚 StudyHub
+**Flask · SQLAlchemy · Flask-Migrate · SQLite/PostgreSQL**
 
-A collaborative educational platform.
+### 💼 [JobBoard](https://github.com/EsmoAghamedova/Job-Board) · [Live app](https://job-board-1fwu.onrender.com/)
+A full-stack job listings app with authentication, owner-only listing management, applications, protected CV downloads, and external API integration. Built as a Python course final project.
 
-- React + TypeScript frontend
-- Flask backend
-- API integration and application architecture
+**Flask · SQLAlchemy · Flask-Login · Flask-WTF · Pytest**
 
-### 📦 Inventory Dashboard
+### 📚 [StudyHub](https://github.com/EsmoAghamedova/studyhub)
+A collaborative study productivity app with JWT authentication, searchable notes, a Pomodoro timer, session tracking, and a study dashboard. I led backend API, database, and authentication work.
 
-A backend-oriented inventory management project.
+**React · Flask · Flask-SQLAlchemy · Flask-JWT-Extended · SQLite**
 
-- Python and FastAPI
-- Database integration
-- API development and data management
+### 🌿 [CalmSpace](https://github.com/EsmoAghamedova/flask-jinja)
+A wellness and productivity tracker for moods, habits, and tasks, with achievements, admin statistics, and email verification/password reset flows.
 
-### 🌿 CalmSpace
+**Flask · SQLAlchemy · SQLite/PostgreSQL · Resend**
 
-A Flask-based wellness and productivity application.
+### 🚢 [International Cargo Shipping Platform](https://github.com/EsmoAghamedova/International-Cargo-Shipping-Platform) · [Live app](https://esmoaghamedova.github.io/International-Cargo-Shipping-Platform/)
+A responsive cargo-shipping interface for shipment workflows, built as a TypeScript/React application. Real-time tracking and payment integrations are listed as future work in the project.
 
-- Python and Flask
-- SQLAlchemy
-- SQLite / PostgreSQL
+**React · TypeScript · Vite · Zustand · React Query · Vitest**
 
 ---
 
@@ -134,12 +131,12 @@ A Flask-based wellness and productivity application.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EsmoAghamedova&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsmoAghamedova&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EsmoAghamedova&theme=tokyonight" alt="GitHub profile summary" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=EsmoAghamedova&theme=tokyo-night&hide_border=true" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EsmoAghamedova&theme=tokyonight" alt="GitHub statistics" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EsmoAghamedova&theme=tokyonight" alt="Most used languages by commits" />
 </p>
 
 ---
